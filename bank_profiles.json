@@ -1,0 +1,399 @@
+{
+  "_readme": "Coordinates are in INCHES, measured from the TOP-LEFT corner of the check. These are starting estimates based on common PH check layouts, NOT verified measurements of any real check book. You MUST calibrate them against your actual check stock before printing anything real -- see quickstart.md 'Calibrating a bank profile'. font_size is in points. page_width_in/page_height_in describe the physical check size.",
+  "Generic (calibrate me)": {
+    "page_width_in": 8.0,
+    "page_height_in": 3.5,
+    "date": {
+      "x": 6.3,
+      "y": 0.6,
+      "font_size": 10
+    },
+    "payee": {
+      "x": 0.9,
+      "y": 1.2,
+      "font_size": 11
+    },
+    "amount_numeric": {
+      "x": 6.9,
+      "y": 1.2,
+      "font_size": 11
+    },
+    "amount_words_line1": {
+      "x": 0.6,
+      "y": 1.55,
+      "font_size": 10,
+      "max_chars": 78
+    },
+    "amount_words_line2": {
+      "x": 0.6,
+      "y": 1.8,
+      "font_size": 10,
+      "max_chars": 78
+    },
+    "memo": {
+      "x": 0.6,
+      "y": 3.0,
+      "font_size": 9
+    }
+  },
+  "BDO (Banco de Oro)": {
+    "page_width_in": 8.0,
+    "page_height_in": 3.25,
+    "date": {
+      "x": 6.4,
+      "y": 0.55,
+      "font_size": 10
+    },
+    "payee": {
+      "x": 1.0,
+      "y": 1.15,
+      "font_size": 11
+    },
+    "amount_numeric": {
+      "x": 7.0,
+      "y": 1.15,
+      "font_size": 11
+    },
+    "amount_words_line1": {
+      "x": 0.6,
+      "y": 1.5,
+      "font_size": 10,
+      "max_chars": 78
+    },
+    "amount_words_line2": {
+      "x": 0.6,
+      "y": 1.73,
+      "font_size": 10,
+      "max_chars": 78
+    },
+    "memo": {
+      "x": 0.6,
+      "y": 2.75,
+      "font_size": 9
+    }
+  },
+  "BPI (Bank of the Philippine Islands)": {
+    "page_width_in": 8.0,
+    "page_height_in": 3.25,
+    "date": {
+      "x": 6.35,
+      "y": 0.5,
+      "font_size": 10
+    },
+    "payee": {
+      "x": 1.0,
+      "y": 1.05,
+      "font_size": 11
+    },
+    "amount_numeric": {
+      "x": 6.95,
+      "y": 1.05,
+      "font_size": 11
+    },
+    "amount_words_line1": {
+      "x": 0.6,
+      "y": 1.4,
+      "font_size": 10,
+      "max_chars": 78
+    },
+    "amount_words_line2": {
+      "x": 0.6,
+      "y": 1.62,
+      "font_size": 10,
+      "max_chars": 78
+    },
+    "memo": {
+      "x": 0.6,
+      "y": 2.7,
+      "font_size": 9
+    }
+  },
+  "Metrobank": {
+    "page_width_in": 8.0,
+    "page_height_in": 3.25,
+    "date": {
+      "x": 6.35,
+      "y": 0.55,
+      "font_size": 10
+    },
+    "payee": {
+      "x": 1.0,
+      "y": 1.2,
+      "font_size": 11
+    },
+    "amount_numeric": {
+      "x": 6.95,
+      "y": 1.2,
+      "font_size": 11
+    },
+    "amount_words_line1": {
+      "x": 0.6,
+      "y": 1.55,
+      "font_size": 10,
+      "max_chars": 78
+    },
+    "amount_words_line2": {
+      "x": 0.6,
+      "y": 1.77,
+      "font_size": 10,
+      "max_chars": 78
+    },
+    "memo": {
+      "x": 0.6,
+      "y": 2.75,
+      "font_size": 9
+    }
+  },
+  "Landbank": {
+    "page_width_in": 8.0,
+    "page_height_in": 3.25,
+    "date": {
+      "x": 6.3,
+      "y": 0.55,
+      "font_size": 10
+    },
+    "payee": {
+      "x": 0.9,
+      "y": 1.15,
+      "font_size": 11
+    },
+    "amount_numeric": {
+      "x": 6.9,
+      "y": 1.15,
+      "font_size": 11
+    },
+    "amount_words_line1": {
+      "x": 0.6,
+      "y": 1.5,
+      "font_size": 10,
+      "max_chars": 78
+    },
+    "amount_words_line2": {
+      "x": 0.6,
+      "y": 1.73,
+      "font_size": 10,
+      "max_chars": 78
+    },
+    "memo": {
+      "x": 0.6,
+      "y": 2.7,
+      "font_size": 9
+    }
+  },
+  "PNB (Philippine National Bank)": {
+    "page_width_in": 8.0,
+    "page_height_in": 3.25,
+    "date": {
+      "x": 6.3,
+      "y": 0.57,
+      "font_size": 10
+    },
+    "payee": {
+      "x": 0.95,
+      "y": 1.17,
+      "font_size": 11
+    },
+    "amount_numeric": {
+      "x": 6.9,
+      "y": 1.17,
+      "font_size": 11
+    },
+    "amount_words_line1": {
+      "x": 0.6,
+      "y": 1.53,
+      "font_size": 10,
+      "max_chars": 78
+    },
+    "amount_words_line2": {
+      "x": 0.6,
+      "y": 1.75,
+      "font_size": 10,
+      "max_chars": 78
+    },
+    "memo": {
+      "x": 0.6,
+      "y": 2.7,
+      "font_size": 9
+    }
+  },
+  "Chinabank": {
+    "page_width_in": 8.0,
+    "page_height_in": 3.25,
+    "date": {
+      "x": 6.35,
+      "y": 0.55,
+      "font_size": 10
+    },
+    "payee": {
+      "x": 1.0,
+      "y": 1.17,
+      "font_size": 11
+    },
+    "amount_numeric": {
+      "x": 6.95,
+      "y": 1.17,
+      "font_size": 11
+    },
+    "amount_words_line1": {
+      "x": 0.6,
+      "y": 1.53,
+      "font_size": 10,
+      "max_chars": 78
+    },
+    "amount_words_line2": {
+      "x": 0.6,
+      "y": 1.75,
+      "font_size": 10,
+      "max_chars": 78
+    },
+    "memo": {
+      "x": 0.6,
+      "y": 2.7,
+      "font_size": 9
+    }
+  },
+  "Security Bank": {
+    "page_width_in": 8.0,
+    "page_height_in": 3.25,
+    "date": {
+      "x": 6.3,
+      "y": 0.55,
+      "font_size": 10
+    },
+    "payee": {
+      "x": 0.9,
+      "y": 1.15,
+      "font_size": 11
+    },
+    "amount_numeric": {
+      "x": 6.9,
+      "y": 1.15,
+      "font_size": 11
+    },
+    "amount_words_line1": {
+      "x": 0.6,
+      "y": 1.5,
+      "font_size": 10,
+      "max_chars": 78
+    },
+    "amount_words_line2": {
+      "x": 0.6,
+      "y": 1.73,
+      "font_size": 10,
+      "max_chars": 78
+    },
+    "memo": {
+      "x": 0.6,
+      "y": 2.7,
+      "font_size": 9
+    }
+  },
+  "UnionBank": {
+    "page_width_in": 8.0,
+    "page_height_in": 3.25,
+    "date": {
+      "x": 6.3,
+      "y": 0.55,
+      "font_size": 10
+    },
+    "payee": {
+      "x": 0.9,
+      "y": 1.15,
+      "font_size": 11
+    },
+    "amount_numeric": {
+      "x": 6.9,
+      "y": 1.15,
+      "font_size": 11
+    },
+    "amount_words_line1": {
+      "x": 0.6,
+      "y": 1.5,
+      "font_size": 10,
+      "max_chars": 78
+    },
+    "amount_words_line2": {
+      "x": 0.6,
+      "y": 1.73,
+      "font_size": 10,
+      "max_chars": 78
+    },
+    "memo": {
+      "x": 0.6,
+      "y": 2.7,
+      "font_size": 9
+    }
+  },
+  "RCBC": {
+    "page_width_in": 8.0,
+    "page_height_in": 3.25,
+    "date": {
+      "x": 6.3,
+      "y": 0.55,
+      "font_size": 10
+    },
+    "payee": {
+      "x": 0.9,
+      "y": 1.15,
+      "font_size": 11
+    },
+    "amount_numeric": {
+      "x": 6.9,
+      "y": 1.15,
+      "font_size": 11
+    },
+    "amount_words_line1": {
+      "x": 0.6,
+      "y": 1.5,
+      "font_size": 10,
+      "max_chars": 78
+    },
+    "amount_words_line2": {
+      "x": 0.6,
+      "y": 1.73,
+      "font_size": 10,
+      "max_chars": 78
+    },
+    "memo": {
+      "x": 0.6,
+      "y": 2.7,
+      "font_size": 9
+    }
+  },
+  "EastWest Bank": {
+    "page_width_in": 8.0,
+    "page_height_in": 3.25,
+    "date": {
+      "x": 6.3,
+      "y": 0.55,
+      "font_size": 10
+    },
+    "payee": {
+      "x": 0.9,
+      "y": 1.15,
+      "font_size": 11
+    },
+    "amount_numeric": {
+      "x": 6.9,
+      "y": 1.15,
+      "font_size": 11
+    },
+    "amount_words_line1": {
+      "x": 0.6,
+      "y": 1.5,
+      "font_size": 10,
+      "max_chars": 78
+    },
+    "amount_words_line2": {
+      "x": 0.6,
+      "y": 1.73,
+      "font_size": 10,
+      "max_chars": 78
+    },
+    "memo": {
+      "x": 0.6,
+      "y": 2.7,
+      "font_size": 9
+    }
+  }
+}
